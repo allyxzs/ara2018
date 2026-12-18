@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Room amenity delivery",
+   "requests_per_shift": 46,
+   "minutes_each": 9,
+   "guest_delight_pct": 88,
+   "staff_minutes_saved": 140
+  },
+  {
+   "name": "Lobby concierge guide",
+   "requests_per_shift": 38,
+   "minutes_each": 6,
+   "guest_delight_pct": 82,
+   "staff_minutes_saved": 95
+  },
+  {
+   "name": "Luggage follow-me cart",
+   "requests_per_shift": 22,
+   "minutes_each": 14,
+   "guest_delight_pct": 76,
+   "staff_minutes_saved": 110
+  },
+  {
+   "name": "Pool towel rounds",
+   "requests_per_shift": 30,
+   "minutes_each": 11,
+   "guest_delight_pct": 64,
+   "staff_minutes_saved": 85
+  },
+  {
+   "name": "Night corridor patrol",
+   "requests_per_shift": 12,
+   "minutes_each": 18,
+   "guest_delight_pct": 42,
+   "staff_minutes_saved": 70
+  }
+ ]
+}
